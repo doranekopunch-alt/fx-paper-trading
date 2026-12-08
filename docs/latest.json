@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-07T13:19:35.758145+09:00",
+  "generated_at": "2026-12-08T17:17:38.354106+09:00",
   "pairs": {
     "USDJPY": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "signal": "買い",
-      "balance_jpy": 3408.57,
-      "close": 160.935
+      "balance_jpy": 3404.44,
+      "close": 160.74001
     },
     "EURJPY": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "signal": "売り",
-      "balance_jpy": 3399.91,
-      "close": 174.017
+      "balance_jpy": 3401.49,
+      "close": 173.936
     },
     "EURUSD": {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "signal": "売り",
-      "balance_jpy": 3468.14,
-      "close": 1.08131
+      "balance_jpy": 3465.44,
+      "close": 1.08216
     }
   },
   "warnings": [],
   "currency": "JPY",
   "initial_jpy": 10000.0,
-  "total_jpy": 10276.62,
-  "pnl_jpy": 276.62,
+  "total_jpy": 10271.37,
+  "pnl_jpy": 271.37,
   "history": [
     {
       "pair": "USDJPY",
@@ -529,6 +529,24 @@
       "date": "2026-12-04",
       "balance_jpy": 3468.14,
       "daily_return_pct": 0.2855
+    },
+    {
+      "pair": "USDJPY",
+      "date": "2026-12-07",
+      "balance_jpy": 3404.44,
+      "daily_return_pct": -0.1212
+    },
+    {
+      "pair": "EURJPY",
+      "date": "2026-12-07",
+      "balance_jpy": 3401.49,
+      "daily_return_pct": 0.0465
+    },
+    {
+      "pair": "EURUSD",
+      "date": "2026-12-07",
+      "balance_jpy": 3465.44,
+      "daily_return_pct": -0.0779
     }
   ]
 }
