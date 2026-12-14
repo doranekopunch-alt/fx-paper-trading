@@ -1,13 +1,13 @@
 {
   "last_date": {
-    "USDJPY": "2026-12-10",
-    "EURJPY": "2026-12-10",
-    "EURUSD": "2026-12-10"
+    "USDJPY": "2026-12-11",
+    "EURJPY": "2026-12-11",
+    "EURUSD": "2026-12-11"
   },
   "balances": {
-    "USDJPY": 3411.9380184225934,
-    "EURJPY": 3372.0182804520737,
-    "EURUSD": 3442.9169187263888
+    "USDJPY": 3421.807875998379,
+    "EURJPY": 3402.4998162115035,
+    "EURUSD": 3484.0453748788163
   },
   "history": [
     {
@@ -585,6 +585,24 @@
       "date": "2026-12-10",
       "balance_jpy": 3442.92,
       "daily_return_pct": -0.2396
+    },
+    {
+      "pair": "USDJPY",
+      "date": "2026-12-11",
+      "balance_jpy": 3421.81,
+      "daily_return_pct": 0.2893
+    },
+    {
+      "pair": "EURJPY",
+      "date": "2026-12-11",
+      "balance_jpy": 3402.5,
+      "daily_return_pct": 0.904
+    },
+    {
+      "pair": "EURUSD",
+      "date": "2026-12-11",
+      "balance_jpy": 3484.05,
+      "daily_return_pct": 1.1946
     }
   ]
 }
